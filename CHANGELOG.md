@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/SIDDHARTH-S-001/lighthouse-ble/compare/v0.2.0...v0.3.0) (2026-12-01)
+
+
+### Features
+
+* replace StrEnum with str and enum in models.py so the library imports on 3.10 ([9a89e64](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/9a89e64256ca64aeeef377c246ec7c3dd891c8f2))
+
+
+### Documentation
+
+* add NOTICE and a fork notice to the README ([da8fed3](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/da8fed3a2f64d0bd58a6b4046d85cec7157fe9a0))
+* add NOTICE and a fork notice to the README ([f924a1c](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/f924a1cc417ff70aae1d9755b4241cde7985ff9d))
+
 ## [0.2.0](https://github.com/g4bri3lDev/lighthouse-ble/compare/v0.1.1...v0.2.0) (2026-09-28)
 
 
