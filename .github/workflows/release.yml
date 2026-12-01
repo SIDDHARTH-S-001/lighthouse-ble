@@ -8,7 +8,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  id-token: write  # For PyPI trusted publishing
 
 jobs:
   release-please:
@@ -18,22 +17,3 @@ jobs:
         id: release
         with:
           release-type: python
-
-      # The following steps only run if a release was created
-      - name: Checkout code
-        if: ${{ steps.release.outputs.release_created }}
-        uses: actions/checkout@v4
-
-      - name: Install uv
-        if: ${{ steps.release.outputs.release_created }}
-        uses: astral-sh/setup-uv@v6
-        with:
-          python-version: "3.13"
-
-      - name: Build package
-        if: ${{ steps.release.outputs.release_created }}
-        run: uv build
-
-      - name: Publish to PyPI
-        if: ${{ steps.release.outputs.release_created }}
-        uses: pypa/gh-action-pypi-publish@release/v1
