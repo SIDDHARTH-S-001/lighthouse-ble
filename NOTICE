@@ -1,0 +1,19 @@
+lighthouse-ble (fork)
+
+This project is based on lighthouse-ble by g4bri3lDev, licensed under the
+Apache License, Version 2.0 (see LICENSE). The original copyright notice and
+the LICENSE file are kept unchanged.
+
+Changes made in this fork (Python 3.10 support):
+- src/lighthouse_ble/models.py: StrEnum replaced by str and Enum, with __str__
+  returning the value, so the library imports on Python 3.10.
+- pyproject.toml: requires-python lowered to >=3.10; ruff target py310; 3.10
+  classifier.
+- uv.lock: regenerated for the new floor.
+- tests/fake_ble.py: Self imported from typing_extensions (typing has no Self
+  before Python 3.11).
+- .github/workflows/ci.yml: Python 3.10 added to the test matrix.
+- .github/workflows/release.yml: PyPI publish steps removed; the fork is not
+  published to PyPI.
+
+This fork is not affiliated with or endorsed by the original author.
