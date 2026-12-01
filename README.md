@@ -1,5 +1,7 @@
 # lighthouse-ble
 
+> **Fork.** This is a fork of [g4bri3lDev/lighthouse-ble](https://github.com/g4bri3lDev/lighthouse-ble) (Apache-2.0) with Python 3.10 support. The changes are listed in [NOTICE](NOTICE). It is not affiliated with or endorsed by the original author.
+
 Async Bluetooth LE control of SteamVR Lighthouse base stations — Valve Index (V2, `LHB-…`) and
 HTC Vive (V1, `HTC BS …`). Built to back a Home Assistant integration, usable on its own.
 
