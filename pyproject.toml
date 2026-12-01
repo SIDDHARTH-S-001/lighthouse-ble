@@ -5,7 +5,7 @@ description = "Async Bluetooth LE control of SteamVR Lighthouse base stations (V
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 authors = [{ name = "g4bri3lDev", email = "admin@g4bri3l.de" }]
 keywords = ["lighthouse", "base-station", "valve-index", "htc-vive", "steamvr", "bluetooth", "ble", "home-assistant"]
 classifiers = [
@@ -13,6 +13,7 @@ classifiers = [
     "Framework :: AsyncIO",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
     "Topic :: Home Automation",
     "Topic :: System :: Hardware",
     "Typing :: Typed",
@@ -50,7 +51,7 @@ strict = true
 files = ["src", "tests"]
 
 [tool.ruff]
-target-version = "py313"
+target-version = "py310"
 line-length = 100
 extend-exclude = ["docs"]
 
