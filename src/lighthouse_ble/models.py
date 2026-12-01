@@ -1,17 +1,20 @@
 """Value types shared by the whole library."""
 
 from dataclasses import dataclass
-from enum import StrEnum
+from enum import Enum
 
 
-class Version(StrEnum):
+class Version(str, Enum):
     """Base station generation."""
 
     V1 = "v1"
     V2 = "v2"
 
+    def __str__(self) -> str:
+        return self.value
 
-class PowerState(StrEnum):
+
+class PowerState(str, Enum):
     """Power state of a base station."""
 
     SLEEP = "sleep"
@@ -19,6 +22,9 @@ class PowerState(StrEnum):
     BOOTING = "booting"
     ON = "on"
     UNKNOWN = "unknown"
+
+    def __str__(self) -> str:
+        return self.value
 
 
 @dataclass(frozen=True, slots=True)
