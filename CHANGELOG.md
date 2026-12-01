@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.1](https://github.com/SIDDHARTH-S-001/lighthouse-ble/compare/v0.3.0...v0.3.1) (2026-12-01)
+
+
+### Documentation
+
+* install the fork from a release tag without naming a version ([e927d82](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/e927d822b02adcc938a2b6e866eec5b7739cd5c9))
+* install the fork from a release tag without naming a version ([67b12b1](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/67b12b16a02107877e2ab805a7a21a09beff06b0))
+* install the fork from its tag instead of PyPI ([4e30a81](https://github.com/SIDDHARTH-S-001/lighthouse-ble/commit/4e30a81e0dfdf3b3fa367b618c7278bd47111138))
+
 ## [0.3.0](https://github.com/SIDDHARTH-S-001/lighthouse-ble/compare/v0.2.0...v0.3.0) (2026-12-01)
 
 
