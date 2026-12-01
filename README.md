@@ -17,9 +17,12 @@ connection. Waking from sleep takes about 11 s (reported as `booting`), from sta
 
 ## Install
 
+Requires Python 3.10 or newer. This is a fork: install it from its tag, not from PyPI (the
+`lighthouse-ble` name on PyPI is the upstream package).
+
 ```bash
-uv add lighthouse-ble            # as a library dependency
-uvx lighthouse-ble scan          # run the CLI without installing
+uv add "lighthouse-ble @ git+ssh://git@github.com/SIDDHARTH-S-001/lighthouse-ble@v0.3.0"  # library
+uvx --from "lighthouse-ble @ git+ssh://git@github.com/SIDDHARTH-S-001/lighthouse-ble@v0.3.0" lighthouse-ble scan
 ```
 
 ## Command line
